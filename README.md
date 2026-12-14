@@ -1,16 +1,78 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive notes management application built with React. Users can create and manage their notes, track completed tasks, and organize their notes using different sorting options.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Add new notes with a title and description.
+- Delete existing notes.
+- Mark notes as completed or incomplete.
+- Sort notes by latest created.
+- Sort notes by earliest created.
+- Sort notes by completion status.
+- Display the total number of notes.
+- Track completed and open notes separately.
+- Show the creation date of each note.
+- Manage application state using React Context API and useReducer.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** – Building the user interface.
+- **Vite** – Development environment and build tool.
+- **JavaScript (ES6+)** – Application logic.
+- **CSS** – Styling and layout.
+- **Context API** – Sharing notes state across components.
+- **useReducer** – Managing notes actions and state updates.
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal (usually `http://localhost:5173`).
+
+## Available Scripts
+
+| Command           | Description                       |
+| ----------------- | --------------------------------- |
+| `npm run dev`     | Starts the development server     |
+| `npm run build`   | Builds the project for production |
+| `npm run preview` | Previews the production build     |
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── AddNewNote.jsx
+│   ├── NoteHeader.jsx
+│   ├── NoteList.jsx
+│   └── NoteStatus.jsx
+├── context/
+│   └── NotesContext.jsx
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## Notes
+
+- Notes are currently stored in React state and are not persisted after the application is refreshed.
+- This project focuses on React state management, reusable components, and Context API.
